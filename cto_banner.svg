@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="100%" height="100%" role="img" aria-label="Md. Humayun Farid — CTO at STITBD and AI Systems Architect">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050914"/>
+      <stop offset="55%" stop-color="#0a1628"/>
+      <stop offset="100%" stop-color="#06222c"/>
+    </linearGradient>
+
+    <radialGradient id="glowCyan" cx="78%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#00bfbf" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#0284c7" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#050914" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowEmerald" cx="18%" cy="85%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#050914" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f3ff"/>
+      <stop offset="50%" stop-color="#00bfbf"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d182e" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#070e1d" stop-opacity="0.96"/>
+    </linearGradient>
+
+    <linearGradient id="cardBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f3ff" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#38bdf8" stroke-width="0.6" stroke-opacity="0.08"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Canvas -->
+  <rect width="1280" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1280" height="320" rx="16" fill="url(#grid)"/>
+  <rect width="1280" height="320" rx="16" fill="url(#glowCyan)"/>
+  <rect width="1280" height="320" rx="16" fill="url(#glowEmerald)"/>
+
+  <!-- Subtle Outer Border -->
+  <rect x="1" y="1" width="1278" height="318" rx="15" fill="none" stroke="url(#cardBorder)" stroke-width="1.5"/>
+
+  <!-- Top Accent Hairline -->
+  <rect x="44" y="0" width="340" height="3" rx="1.5" fill="url(#accentLine)"/>
+
+  <!-- Decorative Neural / Architecture Nodes (Subtle Background) -->
+  <g stroke="#00bfbf" stroke-opacity="0.14" stroke-width="1" fill="none">
+    <path d="M 650 55 L 720 55 L 755 90"/>
+    <path d="M 620 265 L 700 265 L 735 230"/>
+    <circle cx="650" cy="55" r="3" fill="#00f3ff" fill-opacity="0.35"/>
+    <circle cx="620" cy="265" r="3" fill="#10b981" fill-opacity="0.35"/>
+  </g>
+
+  <!-- LEFT COLUMN: EXECUTIVE CTO IDENTITY -->
+  <g transform="translate(48, 40)">
+    <!-- Status Pill -->
+    <rect x="0" y="0" width="388" height="28" rx="14" fill="#0b1f33" stroke="#00bfbf" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="16" cy="14" r="4" fill="#10b981"/>
+    <text x="28" y="18" fill="#a5f3fc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">CTO @ STITBD  //  AI EXPERT &amp; ARCHITECT</text>
+
+    <!-- Name -->
+    <text x="0" y="82" fill="#ffffff" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.5">Md. Humayun Farid</text>
+
+    <!-- Executive Role Subtitle -->
+    <text x="0" y="114" fill="#00e5ff" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="0.3">Chief Technology Officer  •  AI Systems Developer  •  Enterprise Architect</text>
+
+    <!-- Description -->
+    <text x="0" y="146" fill="#94a3b8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Leading AI automation, high-scale SaaS platforms, Flutter mobile ecosystems,</text>
+    <text x="0" y="166" fill="#94a3b8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">ZKTeco biometric &amp; IoT hardware sync, and hardened Linux cloud infrastructure.</text>
+
+    <!-- Flagship & Core Capability Pills -->
+    <g transform="translate(0, 198)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700">
+      <rect x="0" y="0" width="112" height="30" rx="7" fill="#091e2c" stroke="#00bfbf" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="56" y="19" fill="#67e8f9" text-anchor="middle">ST Courier</text>
+
+      <rect x="122" y="0" width="88" height="30" rx="7" fill="#091e2c" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="166" y="19" fill="#7dd3fc" text-anchor="middle">STHRM</text>
+
+      <rect x="220" y="0" width="90" height="30" rx="7" fill="#092420" stroke="#10b981" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="265" y="19" fill="#6ee7b7" text-anchor="middle">ST EDU</text>
+
+      <rect x="320" y="0" width="136" height="30" rx="7" fill="#131836" stroke="#818cf8" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="388" y="19" fill="#c7d2fe" text-anchor="middle">LLMs &amp; AI Agents</text>
+
+      <rect x="466" y="0" width="178" height="30" rx="7" fill="#0f172a" stroke="#475569" stroke-opacity="0.7" stroke-width="1"/>
+      <text x="555" y="19" fill="#e2e8f0" text-anchor="middle">Laravel • Flutter • VPS</text>
+    </g>
+  </g>
+
+  <!-- RIGHT COLUMN: EXECUTIVE ARCHITECTURE CARD -->
+  <g transform="translate(744, 34)">
+    <rect x="0" y="0" width="490" height="252" rx="14" fill="url(#cardBg)" stroke="url(#cardBorder)" stroke-width="1.2"/>
+
+    <!-- Window Bar -->
+    <rect x="0" y="0" width="490" height="34" rx="14" fill="#0e1a33"/>
+    <rect x="0" y="20" width="490" height="14" fill="#0e1a33"/>
+    <circle cx="20" cy="17" r="4.5" fill="#ef4444"/>
+    <circle cx="36" cy="17" r="4.5" fill="#f59e0b"/>
+    <circle cx="52" cy="17" r="4.5" fill="#10b981"/>
+    <text x="72" y="21" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600">cto_architecture.ts</text>
+    <text x="470" y="21" fill="#10b981" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">VERIFIED // 5+ YRS</text>
+
+    <!-- Code Content -->
+    <g transform="translate(22, 60)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.2" font-weight="600">
+      <text y="0"><tspan fill="#38bdf8">const</tspan> <tspan fill="#00f3ff">leadership</tspan> <tspan fill="#e2e8f0">= {</tspan></text>
+      <text x="16" y="24"><tspan fill="#94a3b8">role:</tspan> <tspan fill="#fde68a">"Chief Technology Officer @ STITBD"</tspan><tspan fill="#e2e8f0">,</tspan></text>
+      <text x="16" y="48"><tspan fill="#94a3b8">ai:</tspan> <tspan fill="#e2e8f0">[</tspan><tspan fill="#6ee7b7">"LLMs"</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#6ee7b7">"RAG"</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#6ee7b7">"AI Agents"</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#6ee7b7">"Automation"</tspan><tspan fill="#e2e8f0">],</tspan></text>
+      <text x="16" y="72"><tspan fill="#94a3b8">platforms:</tspan> <tspan fill="#e2e8f0">[</tspan><tspan fill="#7dd3fc">"ST Courier"</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#7dd3fc">"STHRM"</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#7dd3fc">"ST EDU"</tspan><tspan fill="#e2e8f0">],</tspan></text>
+      <text x="16" y="96"><tspan fill="#94a3b8">hardware:</tspan> <tspan fill="#fde68a">"ZKTeco ADMS / Biometric Cloud Sync"</tspan><tspan fill="#e2e8f0">,</tspan></text>
+      <text x="16" y="120"><tspan fill="#94a3b8">infra:</tspan> <tspan fill="#fde68a">"Linux VPS • WHM/cPanel • Nginx/SSL"</tspan><tspan fill="#e2e8f0">,</tspan></text>
+      <text x="16" y="144"><tspan fill="#94a3b8">web:</tspan> <tspan fill="#00e5ff">"https://humayunfarid.com"</tspan></text>
+      <text y="168"><tspan fill="#e2e8f0">};</tspan></text>
+    </g>
+  </g>
+</svg>

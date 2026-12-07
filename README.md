@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Executive Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b132b,50:006d77,100:00bfbf&height=210&section=header&text=MD.%20HUMAYUN%20FARID&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Chief%20Technology%20Officer%20(CTO)%20%7C%20AI%20Expert%20%E2%80%A2%20AI%20Developer&descAlignY=62&descSize=16&descFontColor=cffafe&animation=fadeIn" alt="Md. Humayun Farid Banner" />
+<!-- Custom Executive CTO Banner -->
+<img width="100%" src="cto_banner.svg" alt="Md. Humayun Farid — CTO & AI Systems Architect Banner" />
 
 <h1>
   Md. Humayun Farid
