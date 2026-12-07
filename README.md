@@ -42,7 +42,7 @@ My work sits at the intersection of **Artificial Intelligence**, **Enterprise Fu
 
 * 🏛️ **Executive Leadership:** Driving technology vision, system architecture, sprint governance, client technical proposals, and engineering mentorship as **CTO at STITBD** (`2024 – Present`).
 * 🤖 **AI Expertise & Development:** Designing AI-powered workflows, LLM integrations, RAG pipelines, intelligent automation, and conversational AI agents for enterprise productivity and customer engagement.
-* 💼 **Enterprise Systems:** Architecting mission-critical web & mobile ecosystems using **Laravel, CodeIgniter, Flutter, Dart, and MySQL** — powering platforms like **ST Courier** and **STHRM**.
+* 💼 **Enterprise Systems:** Architecting mission-critical web & mobile ecosystems using **Laravel, CodeIgniter, Flutter, Dart, and MySQL** — powering platforms like **[ST Courier](https://stcourier.stitbd.app/)**, **[STHRM](https://sthrm.stitbd.com/login)**, and **[ST EDU](https://ems.stitbd.net/)**.
 * 🔌 **Hardware & IoT Integration:** Specializing in real-time synchronization of automated **IoT, RFID & Biometric Attendance Systems (ZKTeco)** with cloud HRMS and payroll platforms.
 * 🛡️ **Cloud & DevOps Governance:** Hands-on authority in Linux VPS provisioning, WHM/cPanel, Nginx/Apache tuning, DNS administration, and infrastructure security hardening.
 * 🎓 **Academic Foundation:** B.Sc. in Computer Science & Engineering (CSE), **Daffodil International University** • HSC, **Notre Dame College, Dhaka**.
@@ -96,12 +96,13 @@ My work sits at the intersection of **Artificial Intelligence**, **Enterprise Fu
 
 ## 🚀 Flagship Systems & Production Impact
 
-| System / Initiative | Domain | Architectural Highlights |
-| :--- | :--- | :--- |
-| **ST Courier** | Enterprise Logistics / Mobile | High-throughput parcel tracking & dispatch platform featuring real-time barcode generation, merchant ledger, Cash-on-Delivery (COD) settlement engine, and a cross-platform **Flutter** companion app for riders. |
-| **STHRM** | Enterprise HR & Payroll / IoT | Complete institutional HRMS & payroll suite with direct **ZKTeco Biometric & RFID** device sync, automated punch logging, overtime/deduction calculation, dynamic payslips, and a mobile punch/leave portal. |
-| **AI & Conversational Automation** | Applied AI / Automation | Intelligent chatbot workflows, automated customer onboarding & lead qualification, LLM integrations, RAG knowledge pipelines, and AI-assisted enterprise process automation. |
-| **Managed Cloud & VPS Infrastructure** | DevOps / Security | Production Linux VPS environments with WHM/cPanel, Nginx/Apache optimization, DNS governance, automated backups, and hardened deployment pipelines. |
+| System / Initiative | Domain | Live Demo | Architectural Highlights |
+| :--- | :--- | :---: | :--- |
+| **[ST Courier](https://stcourier.stitbd.app/)** | Enterprise Logistics / Mobile | [![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit-00bfbf?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0f172a)](https://stcourier.stitbd.app/) | High-throughput parcel tracking & dispatch platform featuring real-time barcode generation, merchant ledger, Cash-on-Delivery (COD) settlement engine, and a cross-platform **Flutter** companion app for riders. |
+| **[STHRM](https://sthrm.stitbd.com/login)** | Enterprise HR & Payroll / IoT | [![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0f172a)](https://sthrm.stitbd.com/login) | Complete institutional HRMS & payroll suite with direct **ZKTeco Biometric & RFID** device sync, automated punch logging, overtime/deduction calculation, dynamic payslips, and a mobile punch/leave portal. |
+| **[ST EDU](https://ems.stitbd.net/)** | EdTech / Cloud EMS | [![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit-10b981?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0f172a)](https://ems.stitbd.net/) | Cloud-based Smart Education Management System powering schools, colleges & madrasahs — covering admissions, attendance, exam grading & online results, fee accounting, SMS alerts, and a **Flutter** mobile app. |
+| **AI & Conversational Automation** | Applied AI / Automation | — | Intelligent chatbot workflows, automated customer onboarding & lead qualification, LLM integrations, RAG knowledge pipelines, and AI-assisted enterprise process automation. |
+| **Managed Cloud & VPS Infrastructure** | DevOps / Security | — | Production Linux VPS environments with WHM/cPanel, Nginx/Apache optimization, DNS governance, automated backups, and hardened deployment pipelines. |
 
 ---
 
