@@ -19,7 +19,7 @@
     <img src="https://img.shields.io/badge/CTO-%40%20STITBD-00bfbf?style=for-the-badge&labelColor=0f172a" alt="CTO at STITBD" />
   </a>
   <img src="https://img.shields.io/badge/Focus-AI%20%26%20Enterprise%20Systems-0ea5e9?style=for-the-badge&labelColor=0f172a" alt="AI and Enterprise Systems" />
-  <img src="https://img.shields.io/badge/Contributions-2.1k%2B-10b981?style=for-the-badge&labelColor=0f172a&logo=github&logoColor=white" alt="Contributions 2.1k+" />
+  <img src="https://img.shields.io/badge/Experience-5%2B%20Years-10b981?style=for-the-badge&labelColor=0f172a&logo=github&logoColor=white" alt="Experience 5+ Years" />
   <img src="https://komarev.com/ghpvc/?username=humayunbee&style=for-the-badge&color=00bfbf&label=PROFILE+VIEWS&labelColor=0f172a" alt="Profile Views" />
 </p>
 
@@ -98,9 +98,9 @@ My work sits at the intersection of **Artificial Intelligence**, **Enterprise Fu
 
 | System / Initiative | Domain | Live Demo | Architectural Highlights |
 | :--- | :--- | :---: | :--- |
-| **[ST Courier](https://stcourier.stitbd.app/)** | Enterprise Logistics / Mobile | [![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit-00bfbf?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0f172a)](https://stcourier.stitbd.app/) | High-throughput parcel tracking & dispatch platform featuring real-time barcode generation, merchant ledger, Cash-on-Delivery (COD) settlement engine, and a cross-platform **Flutter** companion app for riders. |
-| **[STHRM](https://sthrm.stitbd.com/login)** | Enterprise HR & Payroll / IoT | [![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0f172a)](https://sthrm.stitbd.com/login) | Complete institutional HRMS & payroll suite with direct **ZKTeco Biometric & RFID** device sync, automated punch logging, overtime/deduction calculation, dynamic payslips, and a mobile punch/leave portal. |
-| **[ST EDU](https://ems.stitbd.net/)** | EdTech / Cloud EMS | [![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit-10b981?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0f172a)](https://ems.stitbd.net/) | Cloud-based Smart Education Management System powering schools, colleges & madrasahs — covering admissions, attendance, exam grading & online results, fee accounting, SMS alerts, and a **Flutter** mobile app. |
+| **[ST Courier](https://stcourier.stitbd.app/)** | Enterprise Logistics / Mobile | [**Visit Live ↗**](https://stcourier.stitbd.app/) | High-throughput parcel tracking & dispatch platform featuring real-time barcode generation, merchant ledger, Cash-on-Delivery (COD) settlement engine, and a cross-platform **Flutter** companion app for riders. |
+| **[STHRM](https://sthrm.stitbd.com/login)** | Enterprise HR & Payroll / IoT | [**Visit Live ↗**](https://sthrm.stitbd.com/login) | Complete institutional HRMS & payroll suite with direct **ZKTeco SpeedFace / ADMS & RFID** biometric sync built from scratch without middleware, overtime/deduction calculation, dynamic payslips, and a mobile punch/leave portal. |
+| **[ST EDU](https://ems.stitbd.net/)** | EdTech / Cloud EMS | [**Visit Live ↗**](https://ems.stitbd.net/) | Cloud-based Smart Education Management System powering schools, colleges & madrasahs — covering admissions, attendance, exam grading & online results, fee accounting, SMS alerts, and a **Flutter** mobile app. |
 | **AI & Conversational Automation** | Applied AI / Automation | — | Intelligent chatbot workflows, automated customer onboarding & lead qualification, LLM integrations, RAG knowledge pipelines, and AI-assisted enterprise process automation. |
 | **Managed Cloud & VPS Infrastructure** | DevOps / Security | — | Production Linux VPS environments with WHM/cPanel, Nginx/Apache optimization, DNS governance, automated backups, and hardened deployment pipelines. |
 
@@ -110,57 +110,70 @@ My work sits at the intersection of **Artificial Intelligence**, **Enterprise Fu
 
 | Period | Role | Organization | Key Scope |
 | :--- | :--- | :--- | :--- |
-| **Jan 2024 – Present** | **Chief Technology Officer (CTO)** | **[STITBD](https://stitbd.com)** | End-to-end technical department leadership, enterprise architecture, server resilience, client consulting, and product delivery. |
-| **Jun 2021 – Dec 2023** | **Software Engineer & Flutter Team Lead** | **[STITBD](https://stitbd.com)** | Full-stack PHP/Laravel & Flutter architecture, state management standards, team mentorship, and Google Play Store releases. |
-| **Jan 2020 – May 2021** | **Digital Marketer & Automation Specialist** | **A4B** | Automated Messenger chatbots for lead qualification & onboarding, data-driven conversion funnels, and programmatic campaigns. |
+| **Jul 2024 – Present** | **Chief Technology Officer (CTO)** | **[STITBD](https://stitbd.com)** | End-to-end technical department leadership, enterprise architecture, server resilience, client consulting, and product delivery. |
+| **Jan 2023 – Jun 2024** | **Software Engineer & Flutter Lead** | **[STITBD](https://stitbd.com)** | Full-stack PHP/Laravel & Flutter architecture, state management standards, ZKTeco hardware integration, team mentorship, and Google Play Store releases. |
+| **Jun 2021 – Dec 2022** | **Software Quality Assurance Engineer** | **[STITBD](https://stitbd.com)** | Functional, UI, API, and regression testing, UAT validation, defect tracking, and production release stability across web and mobile apps. |
+| **Jan 2020 – May 2021** | **Digital Marketing Manager** | **A4B** | Automated Messenger chatbots for lead qualification & onboarding, data-driven conversion funnels, paid growth campaigns, and creative design. |
 
 ---
 
 ## 🛠️ Technology & AI Stack
 
-### 🤖 AI, LLMs & Intelligent Automation
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI%20%2F%20LLMs-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Gemini%20AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![AI Agents](https://img.shields.io/badge/AI%20Agents%20%26%20RAG-00bfbf?style=for-the-badge&logo=robotframework&logoColor=white)
-![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-0f172a?style=for-the-badge&logo=probot&logoColor=00bfbf)
-![Chatbot Automation](https://img.shields.io/badge/Chatbot%20Automation-0084FF?style=for-the-badge&logo=messenger&logoColor=white)
+<div align="center">
 
-### ⚙️ Backend, Databases & APIs
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EE4323?style=for-the-badge&logo=codeigniter&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![REST API](https://img.shields.io/badge/RESTful%20APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+#### 🤖 AI, LLMs & Intelligent Automation
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/OpenAI%20%2F%20LLMs-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI / LLMs" />
+  <img src="https://img.shields.io/badge/Gemini%20AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/AI%20Agents%20%26%20RAG-00bfbf?style=for-the-badge&logo=robotframework&logoColor=white" alt="AI Agents" />
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-0f172a?style=for-the-badge&logo=probot&logoColor=00bfbf" alt="Prompt Engineering" />
+  <img src="https://img.shields.io/badge/Chatbot%20Automation-0084FF?style=for-the-badge&logo=messenger&logoColor=white" alt="Chatbot Automation" />
+</p>
 
-### 📱 Mobile & Frontend Engineering
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+#### ⚙️ Backend, Databases & APIs
+<p>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/CodeIgniter-EE4323?style=for-the-badge&logo=codeigniter&logoColor=white" alt="CodeIgniter" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/RESTful%20APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST API" />
+</p>
 
-### 🛡️ DevOps, Servers & Infrastructure
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Apache](https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white)
-![WHM](https://img.shields.io/badge/WHM-FF6C2C?style=for-the-badge&logo=whm&logoColor=white)
-![cPanel](https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white)
-![Hostinger](https://img.shields.io/badge/Hostinger-673DE6?style=for-the-badge&logo=hostinger&logoColor=white)
-![GoDaddy](https://img.shields.io/badge/GoDaddy-1BDBAD?style=for-the-badge&logo=godaddy&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+#### 📱 Mobile & Frontend Engineering
+<p>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white" alt="jQuery" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="TailwindCSS" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+</p>
 
-### 🧰 Engineering & Design Toolkit
-<p align="left">
+#### 🛡️ DevOps, Servers & Infrastructure
+<p>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
+  <img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white" alt="Apache" />
+  <img src="https://img.shields.io/badge/WHM-FF6C2C?style=for-the-badge&logo=whm&logoColor=white" alt="WHM" />
+  <img src="https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white" alt="cPanel" />
+  <img src="https://img.shields.io/badge/Hostinger-673DE6?style=for-the-badge&logo=hostinger&logoColor=white" alt="Hostinger" />
+  <img src="https://img.shields.io/badge/GoDaddy-1BDBAD?style=for-the-badge&logo=godaddy&logoColor=black" alt="GoDaddy" />
+  <img src="https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+</p>
+
+#### 🧰 Engineering & Design Toolkit
+<p>
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=vscode,androidstudio,git,github,linux,mysql,py,laravel,flutter,tailwind,figma,ai,ps,postman&perline=14" alt="Engineering and Design Toolkit" />
   </a>
 </p>
+
+</div>
 
 ---
 
