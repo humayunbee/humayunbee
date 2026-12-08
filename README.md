@@ -51,69 +51,76 @@ My work sits at the intersection of **Artificial Intelligence**, **Enterprise Fu
 
 ## 🏗️ Core CTO & Engineering Pillars
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🤖 AI Engineering &amp; Intelligent Automation</h3>
-      <ul>
-        <li><b>LLM &amp; Generative AI Integration:</b> Building production AI features powered by modern LLMs, prompt orchestration, and structured tool-calling.</li>
-        <li><b>AI Agents &amp; RAG Pipelines:</b> Designing context-aware assistants, semantic search, and automated knowledge retrieval workflows.</li>
-        <li><b>Conversational &amp; Funnel Automation:</b> Engineering automated chatbots and intelligent lead-qualification pipelines for real-time customer onboarding.</li>
-        <li><b>AI-Driven Operations:</b> Embedding smart analytics, anomaly detection, and workflow automation into enterprise ERP &amp; HRMS products.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🏛️ Enterprise Software &amp; Mobile Architecture</h3>
-      <ul>
-        <li><b>Scalable Backends:</b> High-concurrency RESTful APIs and multi-tenant platforms built with <b>PHP (Laravel / CodeIgniter)</b> and <b>Python</b>.</li>
-        <li><b>Cross-Platform Mobile:</b> Production Android &amp; iOS applications engineered with <b>Flutter &amp; Dart</b>, published to the Google Play Store.</li>
-        <li><b>Database Engineering:</b> Relational schema design, indexing, and query optimization in <b>MySQL</b> for high-volume transactional workloads.</li>
-        <li><b>UI/UX Delivery:</b> Clean, responsive web interfaces using <b>Tailwind CSS, Bootstrap, JavaScript, and jQuery</b>.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔌 IoT, Biometrics &amp; Hardware Sync</h3>
-      <ul>
-        <li><b>Biometric Ecosystem Integration:</b> Seamless real-time device-to-cloud syncing for <b>ZKTeco</b> attendance and access-control hardware.</li>
-        <li><b>Automated Workforce Pipelines:</b> Turning raw hardware punch logs into real-time shift tracking, attendance analytics, and automated payroll.</li>
-        <li><b>Edge Reliability:</b> Resilient sync workers built to handle offline device buffering and multi-branch enterprise deployments.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛡️ DevOps, Cloud &amp; Tech Governance</h3>
-      <ul>
-        <li><b>Server &amp; VPS Architecture:</b> End-to-end Linux VPS provisioning, <b>WHM/cPanel</b> administration, SSL/TLS, and server security monitoring.</li>
-        <li><b>DNS &amp; Hosting Infrastructure:</b> Enterprise domain, DNS routing, and production deployment management across Hostinger, GoDaddy, and cloud servers.</li>
-        <li><b>Engineering Management:</b> Client requirement discovery, technical scoping, code reviews, release pipelines, and agile sprint execution.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+### 🤖 AI Engineering & Intelligent Automation
+* **LLM & Generative AI Integration:** Building production AI features powered by modern LLMs, prompt orchestration, and structured tool-calling.
+* **AI Agents & RAG Pipelines:** Designing context-aware assistants, semantic search, and automated knowledge retrieval workflows.
+* **Conversational & Funnel Automation:** Engineering automated chatbots and intelligent lead-qualification pipelines for real-time customer onboarding.
+* **AI-Driven Operations:** Embedding smart analytics, anomaly detection, and workflow automation into enterprise ERP & HRMS products.
+
+### 🏛️ Enterprise Software & Mobile Architecture
+* **Scalable Backends:** High-concurrency RESTful APIs and multi-tenant platforms built with **PHP (Laravel / CodeIgniter)** and **Python**.
+* **Cross-Platform Mobile:** Production Android & iOS applications engineered with **Flutter & Dart**, published to the Google Play Store.
+* **Database Engineering:** Relational schema design, indexing, and query optimization in **MySQL** for high-volume transactional workloads.
+* **UI/UX Delivery:** Clean, responsive web interfaces using **Tailwind CSS, Bootstrap, JavaScript, and jQuery**.
+
+### 🔌 IoT, Biometrics & Hardware Sync
+* **Biometric Ecosystem Integration:** Seamless real-time device-to-cloud syncing for **ZKTeco** attendance and access-control hardware.
+* **Automated Workforce Pipelines:** Turning raw hardware punch logs into real-time shift tracking, attendance analytics, and automated payroll.
+* **Edge Reliability:** Resilient sync workers built to handle offline device buffering and multi-branch enterprise deployments.
+
+### 🛡️ DevOps, Cloud & Tech Governance
+* **Server & VPS Architecture:** End-to-end Linux VPS provisioning, **WHM/cPanel** administration, SSL/TLS, and server security monitoring.
+* **DNS & Hosting Infrastructure:** Enterprise domain, DNS routing, and production deployment management across Hostinger, GoDaddy, and cloud servers.
+* **Engineering Management:** Client requirement discovery, technical scoping, code reviews, release pipelines, and agile sprint execution.
 
 ---
 
 ## 🚀 Flagship Systems & Production Impact
 
-| System / Initiative | Domain | Live Demo | Architectural Highlights |
-| :--- | :--- | :---: | :--- |
-| **[ST Courier](https://stcourier.stitbd.app/)** | Enterprise Logistics / Mobile | [**Visit Live ↗**](https://stcourier.stitbd.app/) | High-throughput parcel tracking & dispatch platform featuring real-time barcode generation, merchant ledger, Cash-on-Delivery (COD) settlement engine, and a cross-platform **Flutter** companion app for riders. |
-| **[STHRM](https://sthrm.stitbd.com/login)** | Enterprise HR & Payroll / IoT | [**Visit Live ↗**](https://sthrm.stitbd.com/login) | Complete institutional HRMS & payroll suite with direct **ZKTeco SpeedFace / ADMS & RFID** biometric sync built from scratch without middleware, overtime/deduction calculation, dynamic payslips, and a mobile punch/leave portal. |
-| **[ST EDU](https://ems.stitbd.net/)** | EdTech / Cloud EMS | [**Visit Live ↗**](https://ems.stitbd.net/) | Cloud-based Smart Education Management System powering schools, colleges & madrasahs — covering admissions, attendance, exam grading & online results, fee accounting, SMS alerts, and a **Flutter** mobile app. |
-| **AI & Conversational Automation** | Applied AI / Automation | — | Intelligent chatbot workflows, automated customer onboarding & lead qualification, LLM integrations, RAG knowledge pipelines, and AI-assisted enterprise process automation. |
-| **Managed Cloud & VPS Infrastructure** | DevOps / Security | — | Production Linux VPS environments with WHM/cPanel, Nginx/Apache optimization, DNS governance, automated backups, and hardened deployment pipelines. |
+### 📦 [ST Courier](https://stcourier.stitbd.app/) — Enterprise Logistics & Parcel Platform
+`Enterprise Logistics / Mobile` • [**🔗 Visit Live Demo ↗**](https://stcourier.stitbd.app/)
+
+High-throughput parcel tracking & dispatch platform featuring real-time barcode generation, merchant ledger, Cash-on-Delivery (COD) settlement engine, and a cross-platform **Flutter** companion app for riders.
+
+### 👥 [STHRM](https://sthrm.stitbd.com/login) — Enterprise HR, Payroll & ZKTeco Biometric Suite
+`Enterprise HR & Payroll / IoT` • [**🔗 Visit Live Demo ↗**](https://sthrm.stitbd.com/login)
+
+Complete institutional HRMS & payroll suite with direct **ZKTeco SpeedFace / ADMS & RFID** biometric sync built from scratch without middleware, overtime/deduction calculation, dynamic payslips, and a mobile punch/leave portal.
+
+### 🎓 [ST EDU](https://ems.stitbd.net/) — Cloud Smart Education Management System (EMS)
+`EdTech / Cloud EMS` • [**🔗 Visit Live Demo ↗**](https://ems.stitbd.net/)
+
+Cloud-based Smart Education Management System powering schools, colleges & madrasahs — covering admissions, attendance, exam grading & online results, fee accounting, SMS alerts, and a **Flutter** mobile app.
+
+### 🤖 AI & Conversational Automation
+`Applied AI / Automation`
+
+Intelligent chatbot workflows, automated customer onboarding & lead qualification, LLM integrations, RAG knowledge pipelines, and AI-assisted enterprise process automation.
+
+### 🛡️ Managed Cloud & VPS Infrastructure
+`DevOps / Security`
+
+Production Linux VPS environments with WHM/cPanel, Nginx/Apache optimization, DNS governance, automated backups, and hardened deployment pipelines.
 
 ---
 
 ## 📈 Leadership Trajectory
 
-| Period | Role | Organization | Key Scope |
-| :--- | :--- | :--- | :--- |
-| **Jul 2024 – Present** | **Chief Technology Officer (CTO)** | **[STITBD](https://stitbd.com)** | End-to-end technical department leadership, enterprise architecture, server resilience, client consulting, and product delivery. |
-| **Jan 2023 – Jun 2024** | **Software Engineer & Flutter Lead** | **[STITBD](https://stitbd.com)** | Full-stack PHP/Laravel & Flutter architecture, state management standards, ZKTeco hardware integration, team mentorship, and Google Play Store releases. |
-| **Jun 2021 – Dec 2022** | **Software Quality Assurance Engineer** | **[STITBD](https://stitbd.com)** | Functional, UI, API, and regression testing, UAT validation, defect tracking, and production release stability across web and mobile apps. |
-| **Jan 2020 – May 2021** | **Digital Marketing Manager** | **A4B** | Automated Messenger chatbots for lead qualification & onboarding, data-driven conversion funnels, paid growth campaigns, and creative design. |
+### 🏛️ Chief Technology Officer (CTO) — [STITBD](https://stitbd.com)
+**`Jul 2024 – Present`** • *Full-time • Dhaka, Bangladesh*
+* End-to-end technical department leadership, enterprise architecture, server resilience, client consulting, and product delivery.
+
+### 💻 Software Engineer & Flutter Lead — [STITBD](https://stitbd.com)
+**`Jan 2023 – Jun 2024`** • *Full-time*
+* Full-stack PHP/Laravel & Flutter architecture, state management standards, ZKTeco hardware integration, team mentorship, and Google Play Store releases.
+
+### 🧪 Software Quality Assurance Engineer — [STITBD](https://stitbd.com)
+**`Jun 2021 – Dec 2022`** • *Full-time*
+* Functional, UI, API, and regression testing, UAT validation, defect tracking, and production release stability across web and mobile apps.
+
+### 📈 Digital Marketing Manager — A4B
+**`Jan 2020 – May 2021`**
+* Automated Messenger chatbots for lead qualification & onboarding, data-driven conversion funnels, paid growth campaigns, and creative design.
 
 ---
 
@@ -169,7 +176,7 @@ My work sits at the intersection of **Artificial Intelligence**, **Enterprise Fu
 #### 🧰 Engineering & Design Toolkit
 <p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=vscode,androidstudio,git,github,linux,mysql,py,laravel,flutter,tailwind,figma,ai,ps,postman&perline=14" alt="Engineering and Design Toolkit" />
+    <img src="https://skillicons.dev/icons?i=vscode,androidstudio,git,github,linux,mysql,py,laravel,flutter,tailwind,figma,ai,ps,postman&perline=7" alt="Engineering and Design Toolkit" />
   </a>
 </p>
 
